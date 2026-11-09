@@ -19,7 +19,7 @@ We advertise centrally-funded positions from the lab periodically, listed below,
   <cite>Alex Frankell</cite>
 </blockquote>
 
-*Deadlines below were checked on 2 November 2026. Schemes change their dates and rules, so always confirm on the scheme's own page before planning around them.*
+*Deadlines below were checked on 9 November 2026. Schemes change their dates and rules, so always confirm on the scheme's own page before planning around them.*
 
 ## Interns & rotation students
 
@@ -39,7 +39,7 @@ We host rotation and summer students only when we have capacity. The ECI general
   <li class="scheme">
     <h4 class="name"><a href="https://genetics.org.uk/grants/summer-studentships/">Genetics Society Summer Studentship</a></h4>
     <p class="use">Up to 8 weeks at £445 a week, plus up to £750 in lab expenses and a place at the Society's Summer School, usually for second-year undergraduates (or third year on a four-year degree). Both supervisor and student must be Society members.</p>
-    <p class="when">Annual; 2027 student deadline 1 March 2027 (supervisors submit projects by 1 December 2026), applied for via the Society's membership portal</p>
+    <p class="when">Annual; for 2027, students no longer arrange their own project but apply directly to the Society, choosing three preferred projects from those submitted by member supervisors (by 1 December 2026). Student applications open 5 January and close 1 March 2027</p>
   </li>
   <li class="scheme">
     <h4 class="name">College studentships and bursaries</h4>
@@ -147,7 +147,7 @@ For applicants who are already medically qualified.
   <li class="scheme">
     <h4 class="name"><a href="https://www.medschl.cam.ac.uk/phd-programme-health-professionals">PhD Programme for Healthcare Professionals in the East of England</a></h4>
     <p class="use">Cambridge's Wellcome-funded PhD programme for health professionals, open to those registered with the GMC, GDC, NMC, HCPC or RCVS. Generally intended for people who have not yet completed clinical training.</p>
-    <p class="when">Not accepting applications for 2027 entry, as funding has not been renewed; the last round closed 4 November 2025</p>
+    <p class="when">Not accepting applications for 2027 entry, as funding has not been renewed; the last round closed 4 November 2025. Alternative funding for a clinical PhD programme is being explored, so check the page for updates</p>
   </li>
 </ul>
 
