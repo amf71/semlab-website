@@ -19,7 +19,7 @@ We advertise centrally-funded positions from the lab periodically, listed below,
   <cite>Alex Frankell</cite>
 </blockquote>
 
-*Deadlines below were checked on 9 November 2026. Schemes change their dates and rules, so always confirm on the scheme's own page before planning around them.*
+*Deadlines below were checked on 16 November 2026. Schemes change their dates and rules, so always confirm on the scheme's own page before planning around them.*
 
 ## Interns & rotation students
 
@@ -59,7 +59,7 @@ We host rotation and summer students only when we have capacity. The ECI general
   <li class="scheme">
     <h4 class="name"><a href="https://www.oncology.cam.ac.uk/educ-train/postgrad/mphil-cancer-biology-and-medicine-taught">MPhil in Cancer Biology and Medicine</a></h4>
     <p class="use">A one-year taught MPhil in the Department of Oncology, built around a 32-week research project starting in November, alongside lectures and training in biostatistics and bioinformatics. A good route into the field. Get in touch if you would like your project to be with us.</p>
-    <p class="when">Funding deadlines from October (earliest is the Gates Cambridge US round); final deadline 4 March 2027 for October 2027 entry</p>
+    <p class="when">The Gates Cambridge US funding round has closed; the next funding deadline is 8 December 2026 (Gates Cambridge and other international awards), and the final deadline is 4 March 2027 for October 2027 entry, for candidates not being considered for University funding</p>
   </li>
 </ul>
 
@@ -179,7 +179,7 @@ We are happy to support strong candidates applying for independent fellowships, 
   <li class="scheme">
     <h4 class="name"><a href="https://www.aacr.org/grants/">AACR fellowships</a></h4>
     <p class="use">Cancer-focused postdoctoral and clinical research fellowships. Several (though not all) AACR schemes accept host institutions anywhere in the world, so check the eligibility of the specific call. See also the <a href="https://www.aacr.org/professionals/research-funding/funded-research/research-training-and-fellowships/">research training and fellowships</a> overview.</p>
-    <p class="when">Calls vary by scheme; the 2026 NSCLC round has closed. Currently open: the AACR–QuadW Sarcoma Research Fellowship (letter of intent by 12 November 2026) and the AACR John and Elizabeth Leonard Basic Cancer Research Fellowship, which accepts host institutions anywhere in the world (letter of intent by 24 November 2026)</p>
+    <p class="when">Calls vary by scheme; the 2026 NSCLC round and the AACR–QuadW Sarcoma Research Fellowship letter-of-intent stage (12 November 2026) have closed. Currently open: the AACR John and Elizabeth Leonard Basic Cancer Research Fellowship, which accepts host institutions anywhere in the world (letter of intent by 24 November 2026)</p>
   </li>
   <li class="scheme">
     <h4 class="name"><a href="https://www.fulbright.org.uk/our-programmes/fulbright-scholarships-to-the-uk/us-scholars/">Fulbright US Scholar Award</a></h4>
