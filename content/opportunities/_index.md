@@ -19,7 +19,7 @@ We advertise centrally-funded positions from the lab periodically, listed below,
   <cite>Alex Frankell</cite>
 </blockquote>
 
-*Deadlines below were checked on 16 November 2026. Schemes change their dates and rules, so always confirm on the scheme's own page before planning around them.*
+*Deadlines below were checked on 23 November 2026. Schemes change their dates and rules, so always confirm on the scheme's own page before planning around them.*
 
 ## Interns & rotation students
 
@@ -78,7 +78,7 @@ Cambridge PhD places are almost always attached to a funded programme, and most 
   <li class="scheme">
     <h4 class="name"><a href="https://crukcambridgecentre.org.uk/studentships">CRUK Cambridge Centre MRes + PhD (non-clinical)</a></h4>
     <p class="use">A one-year MRes (two laboratory rotations, advanced coursework and clinical shadowing) followed by a three-year PhD in cancer biology, fully funded by Cancer Research UK. Six studentships for 2027 entry, including two through the Black Leaders in Cancer scheme; two places are available for international students this year.</p>
-    <p class="when">Annual competition; 2027-entry applications close 17 November 2026, with interviews in early January 2027</p>
+    <p class="when">Annual competition; 2027-entry applications closed 17 November 2026, with interviews in early January 2027</p>
   </li>
   <li class="scheme">
     <h4 class="name"><a href="https://www.earlycancer.cam.ac.uk/jobs">Early Cancer Institute non-clinical PhD studentships</a></h4>
@@ -137,7 +137,7 @@ For applicants who are already medically qualified.
   <li class="scheme">
     <h4 class="name"><a href="https://crukcambridgecentre.org.uk/education-and-training/ccc-clinical-research-fellowships">CRUK Cambridge Centre Clinical Research Training Fellowships</a></h4>
     <p class="use">A three-year PhD for clinicians in a training post who want a career as a clinician scientist; all medical and surgical specialties are welcome. UK home fee status only.</p>
-    <p class="when">Annual competition; the 2027 round closes 19 November 2026, for fellowships starting 1 October 2027</p>
+    <p class="when">Annual competition; the 2027 round closed 19 November 2026, for fellowships starting 1 October 2027</p>
   </li>
   <li class="scheme">
     <h4 class="name"><a href="https://www.ukri.org/opportunity/professional-doctorate-clinical-research-training-fellowship/">MRC Professional Doctorate: Clinical Research Training Fellowship</a></h4>
@@ -169,7 +169,7 @@ We are happy to support strong candidates applying for independent fellowships, 
   <li class="scheme">
     <h4 class="name"><a href="https://www.hfsp.org/funding/hfsp-funding/postdoctoral-fellowships">HFSP Long-Term Fellowship</a></h4>
     <p class="use">High-risk, interdisciplinary basic life science: an excellent fit for technology- and methodology-led early cancer projects. Two-stage: letter of intent first, full proposal by invitation. You must change both country and research topic. The letter of intent for the 2027 award year closed 12 May 2026; full proposals for shortlisted applicants were due 24 September 2026.</p>
-    <p class="when">Annual; 2027-cycle letter of intent has closed; 2028-cycle dates not yet announced</p>
+    <p class="when">Annual; 2027-cycle letter of intent has closed. For the 2028 cycle, guidelines are due in December 2026, the application site opens mid-March 2027, and the letter of intent is due 11 May 2027 (9:00 US Eastern time)</p>
   </li>
   <li class="scheme">
     <h4 class="name"><a href="https://wellcome.org/research-funding/schemes/wellcome-early-career-awards">Wellcome Early-Career Award</a></h4>
