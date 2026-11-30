@@ -19,7 +19,7 @@ We advertise centrally-funded positions from the lab periodically, listed below,
   <cite>Alex Frankell</cite>
 </blockquote>
 
-*Deadlines below were checked on 23 November 2026. Schemes change their dates and rules, so always confirm on the scheme's own page before planning around them.*
+*Deadlines below were checked on 30 November 2026. Schemes change their dates and rules, so always confirm on the scheme's own page before planning around them.*
 
 ## Interns & rotation students
 
@@ -38,7 +38,7 @@ We host rotation and summer students only when we have capacity. The ECI general
   </li>
   <li class="scheme">
     <h4 class="name"><a href="https://genetics.org.uk/grants/summer-studentships/">Genetics Society Summer Studentship</a></h4>
-    <p class="use">Up to 8 weeks at £445 a week, plus up to £750 in lab expenses and a place at the Society's Summer School, usually for second-year undergraduates (or third year on a four-year degree). Both supervisor and student must be Society members.</p>
+    <p class="use">Up to 8 weeks at £445 a week, plus £750 in lab expenses and a place at the Society's Summer Studentship Workshop, usually for second-year undergraduates (or third year on a four-year degree). Both supervisor and student must be Society members.</p>
     <p class="when">Annual; for 2027, students no longer arrange their own project but apply directly to the Society, choosing three preferred projects from those submitted by member supervisors (by 1 December 2026). Student applications open 5 January and close 1 March 2027</p>
   </li>
   <li class="scheme">
@@ -147,7 +147,7 @@ For applicants who are already medically qualified.
   <li class="scheme">
     <h4 class="name"><a href="https://www.medschl.cam.ac.uk/phd-programme-health-professionals">PhD Programme for Healthcare Professionals in the East of England</a></h4>
     <p class="use">Cambridge's Wellcome-funded PhD programme for health professionals, open to those registered with the GMC, GDC, NMC, HCPC or RCVS. Generally intended for people who have not yet completed clinical training.</p>
-    <p class="when">Not accepting applications for 2027 entry, as funding has not been renewed; the last round closed 4 November 2025. Alternative funding for a clinical PhD programme is being explored, so check the page for updates</p>
+    <p class="when">Applications are open again: the current round closes 26 January 2027, with interviews for shortlisted candidates in March 2027 (dates to be confirmed). The programme now provides salary funding only</p>
   </li>
 </ul>
 
@@ -179,7 +179,7 @@ We are happy to support strong candidates applying for independent fellowships, 
   <li class="scheme">
     <h4 class="name"><a href="https://www.aacr.org/grants/">AACR fellowships</a></h4>
     <p class="use">Cancer-focused postdoctoral and clinical research fellowships. Several (though not all) AACR schemes accept host institutions anywhere in the world, so check the eligibility of the specific call. See also the <a href="https://www.aacr.org/professionals/research-funding/funded-research/research-training-and-fellowships/">research training and fellowships</a> overview.</p>
-    <p class="when">Calls vary by scheme; the 2026 NSCLC round and the AACR–QuadW Sarcoma Research Fellowship letter-of-intent stage (12 November 2026) have closed. Currently open: the AACR John and Elizabeth Leonard Basic Cancer Research Fellowship, which accepts host institutions anywhere in the world (letter of intent by 24 November 2026)</p>
+    <p class="when">Calls vary by scheme; the 2026 NSCLC round and the AACR–QuadW Sarcoma Research Fellowship letter-of-intent stage (12 November 2026) have closed. The letter-of-intent stage for the AACR John and Elizabeth Leonard Basic Cancer Research Fellowship, which accepts host institutions anywhere in the world, closed 24 November 2026; full applications from those who submitted a letter of intent are due 15 March 2027</p>
   </li>
   <li class="scheme">
     <h4 class="name"><a href="https://www.fulbright.org.uk/our-programmes/fulbright-scholarships-to-the-uk/us-scholars/">Fulbright US Scholar Award</a></h4>
