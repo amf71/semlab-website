@@ -19,7 +19,7 @@ We advertise centrally-funded positions from the lab periodically, listed below,
   <cite>Alex Frankell</cite>
 </blockquote>
 
-*Deadlines below were checked on 30 November 2026. Schemes change their dates and rules, so always confirm on the scheme's own page before planning around them.*
+*Deadlines below were checked on 7 December 2026. Schemes change their dates and rules, so always confirm on the scheme's own page before planning around them.*
 
 ## Interns & rotation students
 
@@ -29,7 +29,7 @@ We host rotation and summer students only when we have capacity. The ECI general
   <li class="scheme">
     <h4 class="name"><a href="https://www.earlycancer.cam.ac.uk/early-cancer-institute-summer-programme-2026">Early Cancer Institute Summer Programme</a></h4>
     <p class="use">Our own institute's fully funded 8-week programme: a research project in one of the Institute's groups (including ours), a stipend, Cambridge college accommodation, and weekly workshops on scientific communication and research ethics. Aimed at students entering the final year of an integrated Master's, or about to start a standalone Master's, in a relevant subject. Only five places, so let us know if you're applying and want to work with us.</p>
-    <p class="when">Annual; the 2026 programme ran 6 July – 28 August and applications have closed</p>
+    <p class="when">Annual; the 2026 programme ran 6 July – 28 August. The 2027 programme has been announced as coming soon, but dates and the application window have not yet been published</p>
   </li>
   <li class="scheme">
     <h4 class="name"><a href="https://www.biochemistry.org/grants-and-awards/grants-and-bursaries/summer-vacation-studentships/research-studentship/">Biochemical Society Summer Vacation Studentship</a></h4>
@@ -39,7 +39,7 @@ We host rotation and summer students only when we have capacity. The ECI general
   <li class="scheme">
     <h4 class="name"><a href="https://genetics.org.uk/grants/summer-studentships/">Genetics Society Summer Studentship</a></h4>
     <p class="use">Up to 8 weeks at £445 a week, plus £750 in lab expenses and a place at the Society's Summer Studentship Workshop, usually for second-year undergraduates (or third year on a four-year degree). Both supervisor and student must be Society members.</p>
-    <p class="when">Annual; for 2027, students no longer arrange their own project but apply directly to the Society, choosing three preferred projects from those submitted by member supervisors (by 1 December 2026). Student applications open 5 January and close 1 March 2027</p>
+    <p class="when">Annual; for 2027, students no longer arrange their own project but apply directly to the Society, choosing three preferred projects from those submitted by member supervisors (the supervisor deadline of 1 December 2026 has now passed). Student applications open 5 January and close 1 March 2027</p>
   </li>
   <li class="scheme">
     <h4 class="name">College studentships and bursaries</h4>
@@ -136,8 +136,8 @@ For applicants who are already medically qualified.
   </li>
   <li class="scheme">
     <h4 class="name"><a href="https://crukcambridgecentre.org.uk/education-and-training/ccc-clinical-research-fellowships">CRUK Cambridge Centre Clinical Research Training Fellowships</a></h4>
-    <p class="use">A three-year PhD for clinicians in a training post who want a career as a clinician scientist; all medical and surgical specialties are welcome. UK home fee status only.</p>
-    <p class="when">Annual competition; the 2027 round closed 19 November 2026, for fellowships starting 1 October 2027</p>
+    <p class="use">A three-year PhD for clinicians in a training post who want a career as a clinician scientist; all medical and surgical specialties are welcome. Overseas applicants may apply, but may need to self-fund the difference between overseas and UK fees (approximately £28,980 a year) if they are not eligible for the reduced staff fee rate.</p>
+    <p class="when">Annual competition; the 2027 round closed 18 November 2026, for fellowships starting 1 October 2027</p>
   </li>
   <li class="scheme">
     <h4 class="name"><a href="https://www.ukri.org/opportunity/professional-doctorate-clinical-research-training-fellowship/">MRC Professional Doctorate: Clinical Research Training Fellowship</a></h4>
